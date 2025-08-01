@@ -1,0 +1,119 @@
+/* Smooth scrolling */
+body {
+  scroll-behavior: smooth;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Section padding */
+section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #1e1e1e;
+  border: none;
+  color: #ffffff;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Card link styling */
+.card-link {
+  text-decoration: none;
+  color: #4dabf7;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.card-link:hover {
+  color: #74c0fc;
+  text-decoration: underline;
+}
+
+/* Section backgrounds */
+#home {
+  background-color: #121212 ;
+}
+
+#categories-section {
+  background-color: #121212;
+}
+
+#about {
+  background-color: #121212;
+}
+
+/* Featured image sizing */
+.featured-img {
+  height: 180px;            /* Uniform fixed height */
+  width: 100%;              /* Fill the card width */
+  object-fit: cover;        /* Crop to fill the space without distortion */
+  border-top-left-radius: 0.375rem;  /* Match Bootstrap .card border radius */
+  border-top-right-radius: 0.375rem;
+  display: block;
+}
+
+/* Background image section */
+.intro-section {
+  position: relative;
+  background-image: url('./images/banner.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.intro-section .overlay {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Adjust darkness here */
+  z-index: 1;
+}
+
+/* Text container above overlay */
+.intro-section .intro-content {
+  position: relative;
+  z-index: 2;
+  padding: 5rem 1rem;
+}
+
+/* Category card link styling */
+/* Category Link Card */
+.category-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.category-link h4 {
+  text-decoration: none;
+  transition: text-decoration 0.2s ease;
+}
+
+.category-link:hover h4 {
+  text-decoration: underline;
+}
+
+.card-img-top {
+  height: 400px;               /* Fixed height for all card images */
+  object-fit: cover;           /* Crop image to fit the container */
+  border-top-left-radius: 0.375rem; /* Match Bootstrap card border radius */
+  border-top-right-radius: 0.375rem;
+  width: 100%;
+  display: block;
+}
+
+.card {
+  height: 100%; /* Ensures cards stretch uniformly inside the grid */
+}
+
